@@ -1,6 +1,6 @@
 ﻿namespace CloneCustomer
 {
-    partial class Form1
+    partial class CloneCustomer
     {
         /// <summary>
         ///  Required designer variable.

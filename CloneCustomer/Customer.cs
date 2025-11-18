@@ -1,6 +1,6 @@
 ﻿namespace CloneCustomer
 {
-    public class Customer
+    public class Customer : IDisplayable, ICloneable
     {
         public Customer() { }
 

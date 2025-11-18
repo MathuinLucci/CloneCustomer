@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CloneCustomer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+695f4e594d2679e4617556dcf9705b4d34f575b1")]
 [assembly: System.Reflection.AssemblyProductAttribute("CloneCustomer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CloneCustomer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

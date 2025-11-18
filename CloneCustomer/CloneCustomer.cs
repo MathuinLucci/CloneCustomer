@@ -1,8 +1,8 @@
 namespace CloneCustomer
 {
-    public partial class Form1 : Form
+    public partial class CloneCustomer : Form
     {
-        public Form1()
+        public CloneCustomer()
         {
             InitializeComponent();
         }
@@ -13,6 +13,11 @@ namespace CloneCustomer
         {
             customer = new("John", "Mendez", "jmendez@msysco.com");
             lblCustomer.Text = customer.GetDisplayText();
+        }
+
+        public interface IDisplayable 
+        {
+            string GetDisplayText();
         }
 
         private void btnExit_Click(object sender, EventArgs e)
